@@ -1,0 +1,17 @@
+{
+  "name": "kansai-sake-data",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "register": "node register_to_stripe.js",
+    "search": "node search_products.js"
+  },
+  "keywords": [],
+  "author": "hideokamoto",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "stripe": "^14.21.0"
+  }
+}

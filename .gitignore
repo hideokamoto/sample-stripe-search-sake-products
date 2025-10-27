@@ -1,0 +1,8 @@
+node_modules/
+registration_results.json
+.cursor/
+data/graph.xlsx
+data/japanese.pdf
+data/kansai_breweries.csv
+data/kansai_breweries.json
+data/products.json
